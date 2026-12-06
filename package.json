@@ -1,0 +1,30 @@
+{
+  "name": "sockets-drawing",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [
+    "sockets",
+    "p5.js",
+    "node"
+  ],
+  "homepage": "https://github.com/kkchanngam/sockets-drawing#readme",
+  "bugs": {
+    "url": "https://github.com/kkchanngam/sockets-drawing/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kkchanngam/sockets-drawing.git"
+  },
+  "license": "ISC",
+  "author": "KK Channgam",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "socket.io": "^4.8.4"
+  }
+}
